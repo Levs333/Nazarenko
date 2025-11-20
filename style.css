@@ -1,0 +1,52 @@
+body{
+  font-family: sans-serif;
+  text-align: center;
+  font-size: 20px;
+  
+}
+
+/*Зроби цей сайт красивим 😉*/
+
+header{
+    text-align: center;
+    background-color: red;
+}
+
+ol{
+    text-align: left;
+}
+
+main{
+    font-size: 27px;
+}
+
+footer{
+    text-align: center;
+    background-color: red;
+    font-size:20px;
+    padding:20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
